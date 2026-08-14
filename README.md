@@ -1,4 +1,4 @@
-# LUCIFER_TOOLS v1.0
+# LUCIFER_TOOLS v2.0
 
 ## Web Exploitation Framework
 
